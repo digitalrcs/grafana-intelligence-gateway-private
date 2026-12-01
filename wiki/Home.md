@@ -38,3 +38,9 @@ Trying the supplied demo? **DEMO ONLY - Mock AI (no inference)** returns a fixed
 - [Secure Backend and Secret Storage](Secure-Backend-and-Secrets)
 - [Grafana Compatibility and Certification](Grafana-Compatibility-and-Certification)
 - [Roadmap](Roadmap)
+
+## Versioned documentation
+
+The [multi-page user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+
+This is the private edition. Its documentation is prepared for private distribution, not publication to the public Grafana catalog.

@@ -42,3 +42,8 @@ No model or AI connection is preselected for new panels. Configure the companion
 Both editions preserve `digitalrcs-intelligencegateway-panel` for dashboard compatibility. Install one edition per Grafana instance, replace the full plugin directory when switching, and restart Grafana. This private checkout must push only to `https://github.com/digitalrcs/grafana-intelligence-gateway-private`; public-edition work belongs in the separate public workspace.
 
 The code retains its Apache-2.0 license and inherited attribution. Historical public release notes are retained as historical evidence; they do not certify the private edition.
+
+
+## Versioned user guide
+
+Read the [multi-page documentation](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/docs/multi-page-documentation/catalog-docs) for configuration, supported workflows, and troubleshooting.
