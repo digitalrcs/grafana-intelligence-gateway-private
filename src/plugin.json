@@ -50,5 +50,6 @@
         "name": "Intelligence Gateway Secure AI"
       }
     ]
-  }
+  },
+  "docsPath": "catalog-docs"
 }

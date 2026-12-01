@@ -18,3 +18,4 @@
 - [Grafana Compatibility and Certification](Grafana-Compatibility-and-Certification)
 - [Development and Contributing](Development-and-Contributing)
 - [Roadmap](Roadmap)
+- [Versioned user guide](https://github.com/digitalrcs/grafana-intelligence-gateway-private/tree/docs/multi-page-documentation/catalog-docs)
